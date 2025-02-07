@@ -7,7 +7,7 @@ What I've got for now are the primary tools I use for reverse engineering:
 
 - **Cheat Engine** – For memory scanning and data type dissection (useful for struct layouts, offsets, etc.).
 - **PCSX2 Debugger** – Used for memory scanning within the emulator's memory space and interfacing with the underlying MIPS processor.
-- **Ghidra** – A powerful decompiler for analyzing game binaries.
+- **Ghidra** – A powerful decompiler for analyzing binaries.
 - **Wireshark** – Used for packet sniffing and network analysis.
 
 Perhaps I'll split RE material into its own page eventually.
